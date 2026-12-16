@@ -1,0 +1,12 @@
+[package]
+name = "6afe/roblox-ui-kit"
+description = "Themed, responsive UI components for Roblox in Luau: buttons, panels, toggles, sliders, toasts, design-token themes, and viewport scaling."
+version = "1.0.0"
+license = "MIT"
+authors = ["Mohammed Alshehri (6afe)"]
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+homepage = "https://github.com/6afe/roblox-ui-kit"
+repository = "https://github.com/6afe/roblox-ui-kit"
+
+[dependencies]
